@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Emmanuel Calistus — Computer Science Graduate | Cybersecurity & IoT</title>
+  <meta name="description" content="Emmanuel Calistus — Computer Science graduate specializing in Cybersecurity and IoT. Projects include Sentinel Threat Detection, IoT Weather Station, and freeCodeCamp projects."/>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- Particle canvas -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <header>
+    <nav class="container nav">
+      <div class="brand">
+        <h1>Emmanuel Calistus</h1>
+        <p class="meta">Computer Science Graduate • Cybersecurity & IoT Enthusiast</p>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a class="resume-btn" href="resume.pdf" download>Download Resume</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-left">
+        <h2>Hello — I’m <span class="name">Emmanuel Calistus</span></h2>
+        <h3><span id="typing" class="typing"></span><span class="cursor">|</span></h3>
+        <p class="lead">
+          I build secure systems and IoT solutions — integrating threat intelligence, automation and real-time visualization.
+        </p>
+        <div class="hero-ctas">
+          <a href="#projects" class="btn">View Projects</a>
+          <a href="mailto:Emmanuelcalistus@outlook.com" class="btn btn-outline">Say Hello</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <!-- profile placeholder -->
+        <div class="profile-card">
+          <img src="images/profile.jpg" alt="Profile placeholder - Emmanuel Calistus" id="profile-img">
+          <p class="small">Computer Science Graduate</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="container section fade-in">
+    <h2>About Me</h2>
+    <div class="about-grid">
+      <div>
+        <p>
+          I'm a Computer Science graduate passionate about cybersecurity, IoT systems and secure web development.
+          I design and build practical systems — from IoT devices that push live data to cloud dashboards, to threat detection tools that aggregate multiple intelligence sources and apply heuristic analysis.
+        </p>
+
+        <p><strong>Final year project — IoT Weather Station (overview):</strong>
+          An IoT Weather Station built with an ESP board, GPS module, SIM800 GSM module, battery backup and a 12V adaptor. The device displays live readings on an on-board LCD screen for immediate local viewing and pushes data to the ThingSpeak platform for remote visualization and analytics.
+          Instead of real sensors in one deployment scenario, the device can be configured to ingest API-based weather data and visualize it on ThingSpeak.
+        </p>
+      </div>
+
+      <aside class="quick-contact">
+        <h4>Contact</h4>
+        <p><strong>Email</strong><br><a href="mailto:Emmanuelcalistus@outlook.com">Emmanuelcalistus@outlook.com</a></p>
+        <p><strong>LinkedIn</strong><br><a href="https://www.linkedin.com/in/emmanuelcybersecurity" target="_blank" rel="noopener">linkedin.com/in/emmanuelcybersecurity</a></p>
+        <p><strong>GitHub</strong><br><a href="https://github.com/Ecotech5" target="_blank" rel="noopener">github.com/Ecotech5</a></p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <!-- SKILLS -->
+<section id="skills" class="container section fade-in">
+  <h2>Skills</h2>
+  <div class="skills-category">
+
+    <!-- Programming & Development -->
+    <h3><i class="fa-solid fa-code"></i> Programming & Development</h3>
+    <div class="skills-grid">
+      <div class="skill-card"><i class="fa-brands fa-python"></i> Python</div>
+      <div class="skill-card"><i class="fa-brands fa-js"></i> JavaScript (ES6+)</div>
+      <div class="skill-card"><i class="fa-brands fa-node"></i> Node.js / Express</div>
+      <div class="skill-card"><i class="fa-solid fa-flask"></i> Flask</div>
+      <div class="skill-card"><i class="fa-solid fa-database"></i> MongoDB / Mongoose</div>
+      <div class="skill-card"><i class="fa-solid fa-network-wired"></i> RESTful APIs</div>
+      <div class="skill-card"><i class="fa-solid fa-gamepad"></i> Socket.IO</div>
+    </div>
+
+    <!-- Cybersecurity -->
+    <h3><i class="fa-solid fa-shield-halved"></i> Cybersecurity & Threat Intelligence</h3>
+    <div class="skills-grid">
+      <div class="skill-card"><i class="fa-solid fa-bug"></i> Threat Detection & Response</div>
+      <div class="skill-card"><i class="fa-solid fa-magnifying-glass"></i> Malware & Phishing Analysis</div>
+      <div class="skill-card"><i class="fa-solid fa-network-wired"></i> Port Scanning / Recon</div>
+      <div class="skill-card"><i class="fa-solid fa-lock"></i> Password Security & Hashing</div>
+      <div class="skill-card"><i class="fa-solid fa-user-shield"></i> Web Security (OWASP Top 10)</div>
+    </div>
+
+    <!-- IoT & Embedded -->
+    <h3><i class="fa-solid fa-microchip"></i> IoT & Embedded Systems</h3>
+    <div class="skills-grid">
+      <div class="skill-card"><i class="fa-solid fa-microchip"></i> Microcontrollers (ATmega, Arduino)</div>
+      <div class="skill-card"><i class="fa-solid fa-satellite-dish"></i> IoT Sensor and Communication Modules</div>
+      <div class="skill-card"><i class="fa-solid fa-cloud"></i> Embedded System Modules</div>
+      <div class="skill-card"><i class="fa-solid fa-cloud"></i> API & Cloud Integration</div>
+      
+    </div>
+
+    <!-- Tools -->
+    <h3><i class="fa-solid fa-toolbox"></i> Tools & Platforms</h3>
+    <div class="skills-grid">
+      <div class="skill-card"><i class="fa-brands fa-git-alt"></i> Git / GitHub</div>
+      
+      <div class="skill-card"><i class="fa-solid fa-vial"></i> Postman</div>
+      <div class="skill-card"><i class="fa-solid fa-network-wired"></i> Wireshark</div>
+      <div class="skill-card"><i class="fa-solid fa-terminal"></i> VS Code / CLI / Linux</div>
+    </div>
+
+    <!-- Soft Skills -->
+    <h3><i class="fa-solid fa-user"></i> Soft Skills</h3>
+    <div class="skills-grid">
+      <div class="skill-card"><i class="fa-solid fa-lightbulb"></i> Problem Solving</div>
+      <div class="skill-card"><i class="fa-solid fa-file-pen"></i> Technical Writing</div>
+      <div class="skill-card"><i class="fa-solid fa-people-group"></i> Team Collaboration</div>
+      <div class="skill-card"><i class="fa-solid fa-brain"></i> Research & Continuous Learning</div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- PROJECTS -->
+  <section id="projects" class="container section fade-in">
+    <h2>Projects</h2>
+
+    <div class="projects-grid">
+
+      <!-- Sentinel -->
+      <article class="project-card">
+        <img src="images/sentinel-threat-detection.png" alt="Sentinel Threat Detection App">
+        <div class="card-body">
+          <h3>Sentinel Threat Detection App</h3>
+          <p class="muted">
+            A multi-source threat analysis tool that aggregates intelligence from VirusTotal, URLScan and AbuseIPDB, applies custom heuristic rules to detect suspicious patterns and flags, and allows exporting scan results (CSV/JSON) for reporting.
+          </p>
+          <ul class="features">
+            <li>VirusTotal API integration (file / URL scans)</li>
+            <li>URLScan API integration (detailed URL analysis)</li>
+            <li>AbuseIPDB integration (IP reputation checks)</li>
+            <li>Heuristic engine to detect anomalies and suspicious indicators</li>
+            <li>Export results to CSV / JSON</li>
+            <li>Dashboard and API wrapper (Flask + Python)</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn" href="https://github.com/Ecotech5/Sentinel-Threat-Detection-App.git" target="_blank" rel="noopener">Source Code</a>
+            <a class="btn btn-outline" href="#contact">Request Demo</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- IoT Weather Station -->
+      <article class="project-card">
+        <img src="images/iot-weather-station.png" alt="IoT Weather Station">
+        <div class="card-body">
+          <h3>IoT Weather Station (Final Year Project)</h3>
+          <p class="muted">
+            ESP-based weather station that uses GPS, SIM800 GSM module, battery + 12V adapter, and an LCD screen for local real-time display. Data is sent to ThingSpeak for real-time visualization. The device can also be configured to read API-based weather inputs (instead of local sensors) and present them on both the LCD and ThingSpeak.
+          </p>
+          <ul class="features">
+            <li>ESP board + SIM800 (GSM) for remote connectivity</li>
+            <li>GPS for location-aware timestamps</li>
+            <li>On-board LCD for immediate data view</li>
+            <li>ThingSpeak for cloud visualization and analytics</li>
+            <li>Battery backup + 12V adaptor for remote operation</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn" href="#" target="_blank" rel="noopener">Project notes</a>
+            <a class="btn btn-outline" href="#contact">Contact to view</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Stock Price Checker (freeCodeCamp) -->
+      <article class="project-card">
+        <img src="images/stock-checker.png" alt="Stock Price Checker">
+        <div class="card-body">
+          <h3>Stock Price Checker</h3>
+          <p class="muted">API-based real-time stock price tracker with support for single and dual stock comparison. Built to meet FreeCodeCamp project specifications.</p>
+          <div class="card-actions">
+            <a class="btn" href="https://github.com/Ecotech5/boilerplate-project-stockchecker.git" target="_blank" rel="noopener">Source Code</a>
+            <a class="btn btn-outline" href="#" target="_blank">Live</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Anonymous Message Board (freeCodeCamp) -->
+      <article class="project-card">
+        <img src="images/message-board.png" alt="Anonymous Message Board">
+        <div class="card-body">
+          <h3>Anonymous Message Board</h3>
+          <p class="muted">Secure message board supporting anonymous posting, replies, reporting and deletion with appropriate hashing and moderation rules. FreeCodeCamp project.</p>
+          <div class="card-actions">
+            <a class="btn" href="https://github.com/Ecotech5/boilerplate-project-messageboard.git" target="_blank" rel="noopener">Source Code</a>
+            <a class="btn btn-outline" href="#">Demo</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Secure Real-Time Multiplayer Game -->
+      <article class="project-card">
+        <img src="images/realtime-game.png" alt="Secure Real-Time Multiplayer Game">
+        <div class="card-body">
+          <h3>Secure Real-Time Multiplayer Game</h3>
+          <p class="muted">Browser multiplayer game built with Socket.IO, featuring secure real-time communication and smooth animation. FreeCodeCamp project.</p>
+          <div class="card-actions">
+            <a class="btn" href="https://github.com/Ecotech5/boilerplate-project-secure-real-time-multiplayer-game.git" target="_blank" rel="noopener">Source Code</a>
+            <a class="btn btn-outline" href="#">Play</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- SHA-1 password cracker -->
+      <article class="project-card">
+        <img src="images/sha1-cracker.jpg" alt="SHA-1 Password Cracker">
+        <div class="card-body">
+          <h3>SHA-1 Password Cracker</h3>
+          <p class="muted">A small tool demonstrating hash reversal techniques and dictionary attacks for research/education purposes.</p>
+          <div class="card-actions">
+            <a class="btn" href="https://github.com/Ecotech5/SHA-1-password-cracker.git" target="_blank" rel="noopener">Source Code</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Password Checker -->
+      <article class="project-card">
+        <img src="images/password-checker.jpg" alt="Password Checker">
+        <div class="card-body">
+          <h3>Password Checker</h3>
+          <p class="muted">Utility to validate password strength and check common weaknesses. Contains recommendations for hardening user credentials.</p>
+          <div class="card-actions">
+            <a class="btn" href="https://github.com/Ecotech5/Pasword_checker.git" target="_blank" rel="noopener">Source Code</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Port Scanner -->
+      <article class="project-card">
+        <img src="images/port-scanner.jpg" alt="Port Scanner">
+        <div class="card-body">
+          <h3>Port Scanner</h3>
+          <p class="muted">A network utility for discovering open services during network reconnaissance and pentesting exercises.</p>
+          <div class="card-actions">
+            <a class="btn" href="https://github.com/Ecotech5/port_scanner.git" target="_blank" rel="noopener">Source Code</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+<section id="contact" class="container section fade-in">
+  <h2>Get In Touch</h2>
+  <p class="muted center">
+    I’m always open to collaborations, internships, or discussing new ideas. Let’s connect!
+  </p>
+
+  <div class="contact-grid">
+    <!-- Contact Info -->
+    <div class="contact-info">
+      <div class="info-item">
+        <i class="fas fa-envelope"></i>
+        <div>
+          <h4>Email</h4>
+          <a href="mailto:Emmanuelcalistus@outlook.com">Emmanuelcalistus@outlook.com</a>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <i class="fab fa-linkedin"></i>
+        <div>
+          <h4>LinkedIn</h4>
+          <a href="https://www.linkedin.com/in/emmanuelcybersecurity" target="_blank" rel="noopener">linkedin.com/in/emmanuelcybersecurity</a>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <i class="fab fa-github"></i>
+        <div>
+          <h4>GitHub</h4>
+          <a href="https://github.com/Ecotech5" target="_blank" rel="noopener">github.com/Ecotech5</a>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <i class="fas fa-phone"></i>
+        <div>
+          <h4>Phone</h4>
+          <p>+234 7042104002</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact Form -->
+    <form class="contact-form" action="mailto:Emmanuelcalistus@outlook.com" method="post" enctype="text/plain">
+      <h3>Send a Message</h3>
+      <div class="form-group">
+        <input id="name" name="Name" placeholder="Your Name" required />
+      </div>
+      <div class="form-group">
+        <textarea id="message" name="Message" rows="5" placeholder="Your Message..." required></textarea>
+      </div>
+      <button class="btn" type="submit"><i class="fas fa-paper-plane"></i> Send</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>© <span id="year"></span> EMMANUEL CALISTUS — Built with care.</p>
+  </div>
+</footer>
