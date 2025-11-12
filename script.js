@@ -1,5 +1,5 @@
 // Typing animation
-const roles = ["Cybersecurity Analyst And Python Developer"];
+const roles = ["Full-Stack Developer · Cybersecurity Enthusiast · IoT Practitioner"];
 let roleIndex = 0, charIndex = 0;
 const typingEl = document.getElementById("typing");
 function type() {
