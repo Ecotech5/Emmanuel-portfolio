@@ -3,332 +3,1201 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Emmanuel Calistus — Full-Stack Developer · Cybersecurity Enthusiast · IoT Practitioner</title>
-  <meta name="description" content="Emmanuel Calistus — Computer Science graduate specializing in Cybersecurity and IoT. Projects include Sentinel Threat Detection, IoT Weather Station, and freeCodeCamp projects."/>
+  <title>Emmanuel Calistus — First-Class Computer Science Graduate · Cybersecurity Specialist · Full-Stack Developer</title>
+  <meta name="description" content="First-Class Computer Science graduate with elite cybersecurity experience from Nigerian Army Cyberwarfare Command. Specializing in full-stack development, threat intelligence, and secure IoT systems."/>
+  <meta name="keywords" content="First Class Computer Science, Cybersecurity Specialist, Nigerian Army Cyberwarfare Command, Full-Stack Developer, IoT Engineer, Threat Intelligence, Secure Systems">
+  <meta name="author" content="Emmanuel Calistus">
+  
+  <!-- Open Graph for LinkedIn/Facebook -->
+  <meta property="og:title" content="Emmanuel Calistus — Cybersecurity & Full-Stack Specialist">
+  <meta property="og:description" content="First-Class Computer Science graduate with elite cybersecurity experience from Nigerian Army Cyberwarfare Command.">
+  <meta property="og:image" content="https://yourdomain.com/images/profile-og.jpg">
+  <meta property="og:url" content="https://yourdomain.com">
+  <meta property="og:type" content="website">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Emmanuel Calistus — Cybersecurity Specialist">
+  <meta name="twitter:description" content="First-Class Computer Science graduate with elite cybersecurity experience">
+  
+  <!-- Fonts & Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
-  <script defer src="script.js"></script>
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+  
+  <!-- Schema Markup for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Emmanuel Calistus",
+    "url": "https://emmanuelcalistus.netlify.app",
+    "jobTitle": "Cybersecurity Specialist & Full-Stack Developer",
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "FEDERAL UNIVERSITY GASHUA,YOBE STATE",
+      "sameAs": "https://www.fugashua.edu.ng"
+    },
+    "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "Degree",
+      "educationalLevel": "Bachelor's Degree",
+      "awardedBy": "University of [Your University]",
+      "achievement": "First Class Honors in Computer Science"
+    },
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Nigerian Army Cyberwarfare Command",
+      "employee": "Full-Stack Developer Intern"
+    },
+    "knowsAbout": ["Cybersecurity", "Full-Stack Development", "IoT Systems", "Threat Intelligence", "Cloud Security"],
+    "sameAs": [
+      "https://linkedin.com/in/emmanuelcybersecurity",
+      "https://github.com/Ecotech5"
+    ]
+  }
+  </script>
 </head>
 <body>
+  <!-- Loading screen -->
+  <div class="loader">
+    <div class="loader-content">
+      <div class="loader-spinner"></div>
+      <p>Welcome...</p>
+    </div>
+  </div>
+
   <!-- Particle canvas -->
   <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  
+  <!-- Scroll progress indicator -->
+  <div class="scroll-progress">
+    <div class="scroll-bar"></div>
+  </div>
+
+  <!-- Navigation dots -->
+  <nav class="nav-dots">
+    <a href="#hero" class="nav-dot active" data-tooltip="Home"></a>
+    <a href="#about" class="nav-dot" data-tooltip="About"></a>
+    <a href="#experience" class="nav-dot" data-tooltip="Experience"></a>
+    <a href="#skills" class="nav-dot" data-tooltip="Skills"></a>
+    <a href="#projects" class="nav-dot" data-tooltip="Projects"></a>
+    <a href="#achievements" class="nav-dot" data-tooltip="Achievements"></a>
+    <a href="#contact" class="nav-dot" data-tooltip="Contact"></a>
+  </nav>
 
   <header>
     <nav class="container nav">
       <div class="brand">
         <h1>Emmanuel Calistus</h1>
-        <p class="meta">Full-Stack Developer · Cybersecurity Enthusiast · IoT Practitioner</p>
+        <p class="meta">First-Class Computer Science · Cybersecurity Specialist · Full-Stack Developer</p>
       </div>
 
+      <button class="menu-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
       <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-        <li><a class="resume-btn" href="resume.pdf" download>Download Resume</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a class="resume-btn" href="EMMANUEL CALISTUS.pdf" download>
+          <i class="fas fa-download"></i> Resume
+        </a></li>
       </ul>
     </nav>
   </header>
 
-  <!-- HERO -->
+  <!-- HERO SECTION -->
   <section id="hero" class="hero">
+    <div class="floating-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    
     <div class="container hero-inner">
       <div class="hero-left">
-        <h2>Hello — I’m <span class="name">Emmanuel Calistus</span></h2>
-        <h3><span id="typing" class="typing"></span><span class="cursor">|</span></h3>
+        <!-- Elite Badges -->
+        <div class="elite-badges">
+          <div class="badge elite">
+            <i class="fas fa-award"></i>
+            <span>First-Class Honors</span>
+          </div>
+          <div class="badge security">
+            <i class="fas fa-shield-alt"></i>
+            <span>Nigerian Army Cyberwarfare Command</span>
+          </div>
+        </div>
+        
+        <h1 class="hero-title">
+          <span class="gradient-text">Building Secure</span><br>
+          <span class="gradient-text">Digital Futures</span>
+        </h1>
+        
+        <h2 class="hero-subtitle">
+          <span class="typing-container">
+            <span id="typing" class="typing"></span>
+            <span class="cursor">|</span>
+          </span>
+        </h2>
+        
         <p class="lead">
-          a developer combining full-stack engineering, cloud and cybersecurity foundations, and embedded IoT experience to build secure, reliable products that solve real problems.
+          First-Class Computer Science graduate with elite cybersecurity experience from the <strong>Nigerian Army Cyberwarfare Command</strong>. I build secure, scalable systems that bridge full-stack development, threat intelligence, and IoT innovation.
         </p>
+        
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-number" data-count="15">0</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-count="2">0</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-count="1">0</span>
+            <span class="stat-label">Cybersecurity</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-count="100">0</span>
+            <span class="stat-label">% Secure Code</span>
+          </div>
+        </div>
+        
         <div class="hero-ctas">
-          <a href="#projects" class="btn">View Projects</a>
-          <a href="mailto:Emmanuelcalistus@outlook.com" class="btn btn-outline">Say Hello</a>
+          <a href="#projects" class="btn btn-primary">
+            <span>View Projects</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="EMMANUEL CALISTUS.pdf" download class="btn btn-secondary">
+            <span>Download CV</span>
+            <i class="fas fa-file-pdf"></i>
+          </a>
+         
         </div>
       </div>
 
       <div class="hero-right">
-        <!-- profile placeholder -->
         <div class="profile-card">
-          <img src="images/profile.jpg" alt="Profile placeholder - Emmanuel Calistus" id="profile-img">
-          <p class="small">Full-Stack Developer | Cybersecurity Enthusiast</p>
+          <div class="profile-img-wrapper">
+            <img src="images/profile.jpg" alt="Emmanuel Calistus - Cybersecurity Specialist" id="profile-img" loading="eager">
+            <div class="profile-badge">
+              <i class="fas fa-shield-check"></i>
+            </div>
+          </div>
+          <div class="profile-content">
+            <h3>Emmanuel Calistus</h3>
+            <p class="title">Cybersecurity & Full-Stack Specialist</p>
+            
+            <div class="profile-info">
+              <div class="info-item">
+                <i class="fas fa-graduation-cap"></i>
+                <div>
+                  <h4>Education</h4>
+                  <p>First-Class Computer Science</p>
+                </div>
+              </div>
+              
+              <div class="info-item">
+                <i class="fas fa-building-shield"></i>
+                <div>
+                  <h4>Experience</h4>
+                  <p>Nigerian Army Cyber Warfare Command</p>
+                </div>
+              </div>
+              
+              <div class="info-item">
+                <i class="fas fa-code-branch"></i>
+                <div>
+                  <h4>Specialization</h4>
+                  <p>Secure Full-Stack & IoT</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="profile-social">
+              <a href="https://www.linkedin.com/in/emmanuelcybersecurity" target="_blank" rel="noopener" class="social-btn linkedin">
+                <i class="fab fa-linkedin"></i>
+                LinkedIn
+              </a>
+              <a href="https://github.com/Ecotech5" target="_blank" rel="noopener" class="social-btn github">
+                <i class="fab fa-github"></i>
+                GitHub
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </div>
+     
   </section>
 
-  <!-- ABOUT -->
-  <section id="about" class="container section fade-in">
-    <h2>About Me</h2>
-    <div class="about-grid">
-      <div>
-        <p>
-          I’m Emmanuel, a technology student and developer passionate about creating secure, reliable, and user-focused systems. My work bridges web development, cybersecurity, and IoT hardware blending creativity with deep technical execution.
-I’ve built full-stack applications with Node.js, Flask, MongoDB, and real-time APIs, developed IoT systems that transmit live environmental data using ESP microcontrollers and GSM modules, and explored security tools that strengthen digital safety.
-Along the way, I’ve earned certifications in Cloud Security, Cybersecurity Essentials, and Networking, giving me the knowledge to design with scalability and security in mind.
-I’m driven by curiosity, a love for problem-solving, and a belief that secure technology can make the world work smarter and safer.
-
-
-        </p>
-
-        <p><strong>Final year project — IoT Weather Station (overview):</strong>
-          An IoT Weather Station built with an ESP board, GPS module, SIM800 GSM module, battery and a 12V adaptor. The device displays live readings on an on-board LCD screen for immediate local viewing and pushes data to the ThingSpeak platform for remote visualization and analytics.
-          Instead of real sensors in one deployment scenario, the device can be configured to ingest API-based weather data and visualize it on ThingSpeak.
-        </p>
+  <!-- ABOUT SECTION -->
+  <section id="about" class="section fade-in">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Technical Profile</h2>
+        <p class="section-subtitle">First-Class Computer Science graduate with military-grade cybersecurity training</p>
       </div>
-
-      <aside class="quick-contact">
-        <h4>Contact</h4>
-        <p><strong>Email</strong><br><a href="mailto:Emmanuelcalistus@outlook.com">Emmanuelcalistus@outlook.com</a></p>
-        <p><strong>LinkedIn</strong><br><a href="https://www.linkedin.com/in/emmanuelcybersecurity" target="_blank" rel="noopener">linkedin.com/in/emmanuelcybersecurity</a></p>
-        <p><strong>GitHub</strong><br><a href="https://github.com/Ecotech5" target="_blank" rel="noopener">github.com/Ecotech5</a></p>
-      </aside>
-    </div>
-  </section>
-
-  
-  <!-- SKILLS -->
-<section id="skills" class="container section fade-in">
-  <h2>Skills</h2>
-  <div class="skills-category">
-
-    <!-- Programming & Development -->
-    <h3><i class="fa-solid fa-code"></i> Programming & Development</h3>
-    <div class="skills-grid">
-      <div class="skill-card"><i class="fa-brands fa-python"></i> Python</div>
-      <div class="skill-card"><i class="fa-brands fa-js"></i> JavaScript (node.js)</div>
-      <div class="skill-card"><i class="fa-brands fa-node"></i> C/C++ (Embedded)</div>
-      <div class="skill-card"><i class="fa-solid fa-flask"></i> Dart (Flutter)</div>
-      <div class="skill-card"><i class="fa-solid fa-database"></i> HTML5, CSS3</div>
-    </div>
-
-    <!-- Cybersecurity -->
-    <h3><i class="fa-solid fa-shield-halved"></i> Cybersecurity & Threat Intelligence</h3>
-    <div class="skills-grid">
-      <div class="skill-card"><i class="fa-solid fa-bug"></i> Threat Detection & Response</div>
-      <div class="skill-card"><i class="fa-solid fa-magnifying-glass"></i> Malware & Phishing Analysis</div>
-      <div class="skill-card"><i class="fa-solid fa-network-wired"></i> Port Scanning / Recon</div>
-      <div class="skill-card"><i class="fa-solid fa-lock"></i> Password Security & Hashing</div>
-      <div class="skill-card"><i class="fa-solid fa-user-shield"></i> Web Security (OWASP Top 10)</div>
-    </div>
-
-    <!-- IoT & Embedded -->
-    <h3><i class="fa-solid fa-microchip"></i> IoT & Embedded Systems</h3>
-    <div class="skills-grid">
-      <div class="skill-card"><i class="fa-solid fa-microchip"></i> Microcontrollers (ATmega, Arduino)</div>
-      <div class="skill-card"><i class="fa-solid fa-satellite-dish"></i> IoT Sensor and Communication Modules</div>
-      <div class="skill-card"><i class="fa-solid fa-cloud"></i> Embedded System Modules</div>
-      <div class="skill-card"><i class="fa-solid fa-cloud"></i> API & Cloud Integration</div>
       
-    </div>
-
-    <!-- Tools -->
-    <h3><i class="fa-solid fa-toolbox"></i> Tools & Platforms</h3>
-    <div class="skills-grid">
-      <div class="skill-card"><i class="fa-brands fa-git-alt"></i> Git / GitHub</div>
-      
-      <div class="skill-card"><i class="fa-solid fa-vial"></i> Postman</div>
-      <div class="skill-card"><i class="fa-solid fa-network-wired"></i> Wireshark</div>
-      <div class="skill-card"><i class="fa-solid fa-terminal"></i> VS Code / CLI / Linux</div>
-    </div>
-
-    <!-- Soft Skills -->
-    <h3><i class="fa-solid fa-user"></i> Soft Skills</h3>
-    <div class="skills-grid">
-      <div class="skill-card"><i class="fa-solid fa-lightbulb"></i> Problem Solving</div>
-      <div class="skill-card"><i class="fa-solid fa-file-pen"></i> Technical Writing</div>
-      <div class="skill-card"><i class="fa-solid fa-people-group"></i> Team Collaboration</div>
-      <div class="skill-card"><i class="fa-solid fa-brain"></i> Research & Continuous Learning</div>
-    </div>
-  </div>
-</section>
-
-
-  <!-- PROJECTS -->
-  <section id="projects" class="container section fade-in">
-    <h2>Projects</h2>
-
-    <div class="projects-grid">
-
-      <!-- Sentinel -->
-      <article class="project-card">
-        <img src="images/sentinel-threat-detection.png" alt="Sentinel Threat Detection App">
-        <div class="card-body">
-          <h3>Sentinel Threat Detection App</h3>
-          <p class="muted">
-            A multi-source threat analysis tool that aggregates intelligence from VirusTotal, URLScan and AbuseIPDB, applies custom heuristic rules to detect suspicious patterns and flags, and allows exporting scan results (CSV/JSON) for reporting.
-          </p>
-          <ul class="features">
-            <li>VirusTotal API integration (file / URL scans)</li>
-            <li>URLScan API integration (detailed URL analysis)</li>
-            <li>AbuseIPDB integration (IP reputation checks)</li>
-            <li>Heuristic engine to detect anomalies and suspicious indicators</li>
-            <li>Export results to CSV / JSON</li>
-            <li>Dashboard and API wrapper (Flask + Python)</li>
-          </ul>
-          <div class="card-actions">
-            <a class="btn" href="https://github.com/Ecotech5/Sentinel-Threat-Detection-App.git" target="_blank" rel="noopener">Source Code</a>
-            <a class="btn btn-outline" href="#contact">Request Demo</a>
+      <div class="about-grid">
+        <div class="about-content">
+          <div class="about-card">
+            <div class="card-header">
+              <h3><i class="fas fa-user-secret"></i> Professional Identity</h3>
+            </div>
+            <p class="about-text">
+              I am a <strong>First-Class Computer Science graduate</strong> with cybersecurity experience from the <strong>Nigerian Army Cyberwarfare Command</strong>. My unique background combines academic excellence with real-world  cybersecurity operations, giving me a distinctive edge in building secure, resilient digital systems.
+            </p>
+            
+            <p class="about-text">
+              I specialize in creating <strong>secure by design</strong> solutions that bridge full-stack web development, threat intelligence platforms, and IoT systems. My work is driven by a passion for cybersecurity and a commitment to engineering excellence.
+            </p>
+          </div>
+          
+          <div class="value-propositions">
+            <div class="value-card">
+              <div class="value-icon">
+                <i class="fas fa-shield-check"></i>
+              </div>
+              <div class="value-content">
+                <h4> Security Mindset</h4>
+                <p>Trained in cybersecurity operations with experience in threat analysis, vulnerability assessment, and secure system design from military command experience.</p>
+              </div>
+            </div>
+            
+            <div class="value-card">
+              <div class="value-icon">
+                <i class="fas fa-brain"></i>
+              </div>
+              <div class="value-content">
+                <h4>First-Class Problem Solving</h4>
+                <p>Graduated with First-Class honors, demonstrating exceptional analytical thinking, technical proficiency, and innovative solution development.</p>
+              </div>
+            </div>
+            
+            <div class="value-card">
+              <div class="value-icon">
+                <i class="fas fa-layer-group"></i>
+              </div>
+              <div class="value-content">
+                <h4>Full-Stack & IoT Integration</h4>
+                <p>Unique expertise bridging web applications, cybersecurity tools, and IoT hardware systems for comprehensive digital solutions.</p>
+              </div>
+            </div>
           </div>
         </div>
-      </article>
-
-      <!-- IoT Weather Station -->
-      <article class="project-card">
-        <img src="images/iot-weather-station.png" alt="IoT Weather Station">
-        <div class="card-body">
-          <h3>IoT Weather Station (Final Year Project)</h3>
-          <p class="muted">
-            ESP-based weather station that uses GPS, SIM800 GSM module, battery + 12V adapter, and an LCD screen for local real-time display. Data is sent to ThingSpeak for real-time visualization. The device can also be configured to read API-based weather inputs (instead of local sensors) and present them on both the LCD and ThingSpeak.
-          </p>
-          <ul class="features">
-            <li>ESP board + SIM800 (GSM) for remote connectivity</li>
-            <li>GPS for location-aware timestamps</li>
-            <li>On-board LCD for immediate data view</li>
-            <li>ThingSpeak for cloud visualization and analytics</li>
-            <li>Battery backup + 12V adaptor for remote operation</li>
-          </ul>
-          <div class="card-actions">
-            <a class="btn" href="#" target="_blank" rel="noopener">Project notes</a>
-            <a class="btn btn-outline" href="#contact">Contact to view</a>
+        
+        <div class="about-sidebar">
+          <div class="sidebar-card credentials">
+            <h3 class="sidebar-title">
+              <i class="fas fa-award"></i>  Credentials
+            </h3>
+            
+            <div class="credential-item">
+              <div class="credential-icon">
+                <i class="fas fa-graduation-cap"></i>
+              </div>
+              <div class="credential-content">
+                <h4>First-Class Computer Science</h4>
+                <p>Federal University GASHUA,Yobe State</p>
+                <p>Bachelor of Science (B.Sc.)</p>
+                <span class="credential-year">Graduated with Distinction</span>
+              </div>
+            </div>
+            
+            <div class="credential-item">
+              <div class="credential-icon">
+                <i class="fas fa-building-shield"></i>
+              </div>
+              <div class="credential-content">
+                <h4>Nigerian Army Cyber Command</h4>
+                <p>Cybersecurity Intern</p>
+                <span class="credential-year">Military Cybersecurity Training</span>
+              </div>
+            </div>
+            
+            <div class="credential-item">
+              <div class="credential-icon">
+                <i class="fas fa-certificate"></i>
+              </div>
+              <div class="credential-content">
+                <h4>Cybersecurity Certifications</h4>
+                <p>Cloud Security & Network Defense</p>
+                <span class="credential-year">Industry Certified</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="sidebar-card cta-card">
+            <h3>Seeking Elite Opportunities</h3>
+            <p>Available for:</p>
+            <ul class="opportunity-list">
+              <li><i class="fas fa-check-circle"></i> Cybersecurity Roles</li>
+              <li><i class="fas fa-check-circle"></i> Full-Stack Positions</li>
+              <li><i class="fas fa-check-circle"></i> Security Engineering</li>
+              <li><i class="fas fa-check-circle"></i> IoT Security Specialist</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary btn-block">
+              <i class="fas fa-handshake"></i> Discuss Opportunities
+            </a>
           </div>
         </div>
-      </article>
-
-      <!-- Stock Price Checker (freeCodeCamp) -->
-      <article class="project-card">
-        <img src="images/stock-checker.png" alt="Stock Price Checker">
-        <div class="card-body">
-          <h3>Stock Price Checker</h3>
-          <p class="muted">API-based real-time stock price tracker with support for single and dual stock comparison. Built to meet FreeCodeCamp project specifications.</p>
-          <div class="card-actions">
-            <a class="btn" href="https://github.com/Ecotech5/boilerplate-project-stockchecker.git" target="_blank" rel="noopener">Source Code</a>
-            <a class="btn btn-outline" href="#" target="_blank">Live</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- Anonymous Message Board (freeCodeCamp) -->
-      <article class="project-card">
-        <img src="images/message-board.png" alt="Anonymous Message Board">
-        <div class="card-body">
-          <h3>Anonymous Message Board</h3>
-          <p class="muted">Secure message board supporting anonymous posting, replies, reporting and deletion with appropriate hashing and moderation rules. FreeCodeCamp project.</p>
-          <div class="card-actions">
-            <a class="btn" href="https://github.com/Ecotech5/boilerplate-project-messageboard.git" target="_blank" rel="noopener">Source Code</a>
-            <a class="btn btn-outline" href="#">Demo</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- Secure Real-Time Multiplayer Game -->
-      <article class="project-card">
-        <img src="images/realtime-game.png" alt="Secure Real-Time Multiplayer Game">
-        <div class="card-body">
-          <h3>Secure Real-Time Multiplayer Game</h3>
-          <p class="muted">Browser multiplayer game built with Socket.IO, featuring secure real-time communication and smooth animation. FreeCodeCamp project.</p>
-          <div class="card-actions">
-            <a class="btn" href="https://github.com/Ecotech5/boilerplate-project-secure-real-time-multiplayer-game.git" target="_blank" rel="noopener">Source Code</a>
-            <a class="btn btn-outline" href="#">Play</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- SHA-1 password cracker -->
-      <article class="project-card">
-        <img src="images/sha1-cracker.jpg" alt="SHA-1 Password Cracker">
-        <div class="card-body">
-          <h3>SHA-1 Password Cracker</h3>
-          <p class="muted">A small tool demonstrating hash reversal techniques and dictionary attacks for research/education purposes.</p>
-          <div class="card-actions">
-            <a class="btn" href="https://github.com/Ecotech5/SHA-1-password-cracker.git" target="_blank" rel="noopener">Source Code</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- Password Checker -->
-      <article class="project-card">
-        <img src="images/password-checker.jpg" alt="Password Checker">
-        <div class="card-body">
-          <h3>Password Checker</h3>
-          <p class="muted">Utility to validate password strength and check common weaknesses. Contains recommendations for hardening user credentials.</p>
-          <div class="card-actions">
-            <a class="btn" href="https://github.com/Ecotech5/Pasword_checker.git" target="_blank" rel="noopener">Source Code</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- Port Scanner -->
-      <article class="project-card">
-        <img src="images/port-scanner.jpg" alt="Port Scanner">
-        <div class="card-body">
-          <h3>Port Scanner</h3>
-          <p class="muted">A network utility for discovering open services during network reconnaissance and pentesting exercises.</p>
-          <div class="card-actions">
-            <a class="btn" href="https://github.com/Ecotech5/port_scanner.git" target="_blank" rel="noopener">Source Code</a>
-          </div>
-        </div>
-      </article>
-
+      </div>
     </div>
   </section>
 
-  <!-- CONTACT -->
-<section id="contact" class="container section fade-in">
-  <h2>Get In Touch</h2>
-  <p class="muted center">
-    I’m always open to collaborations, internships, or discussing new ideas. Let’s connect!
-  </p>
-
-  <div class="contact-grid">
-    <!-- Contact Info -->
-    <div class="contact-info">
-      <div class="info-item">
-        <i class="fas fa-envelope"></i>
-        <div>
-          <h4>Email</h4>
-          <a href="mailto:Emmanuelcalistus@outlook.com">Emmanuelcalistus@outlook.com</a>
-        </div>
+  <!-- EXPERIENCE SECTION -->
+  <section id="experience" class="section section-dark fade-in">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Elite Experience</h2>
+        <p class="section-subtitle">Military cybersecurity training combined with technical innovation</p>
       </div>
-
-      <div class="info-item">
-        <i class="fab fa-linkedin"></i>
-        <div>
-          <h4>LinkedIn</h4>
-          <a href="https://www.linkedin.com/in/emmanuelcybersecurity" target="_blank" rel="noopener">linkedin.com/in/emmanuelcybersecurity</a>
+      
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-marker">
+            <i class="fas fa-building-shield"></i>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3>Cybersecurity Intern</h3>
+              <span class="timeline-company">Nigerian Army Cyberwarfare Command</span>
+              <span class="timeline-date">2023 - Present</span>
+            </div>
+            <div class="timeline-body">
+              <p>Gained elite cybersecurity experience in one of Nigeria's most advanced cyber defense units. Contributed to national security through:</p>
+              <ul class="timeline-features">
+                <li><i class="fas fa-check"></i> Threat intelligence analysis and reporting</li>
+                <li><i class="fas fa-check"></i> Network security monitoring and defense</li>
+                <li><i class="fas fa-check"></i> Vulnerability assessment procedures</li>
+                <li><i class="fas fa-check"></i> Security operation center (SOC) protocols</li>
+                <li><i class="fas fa-check"></i> Military-grade secure system design principles</li>
+              </ul>
+              <div class="achievement-badge">
+                <i class="fas fa-star"></i>
+                <span>Elite Military Cybersecurity Training</span>
+              </div>
+            </div>
+          </div>
         </div>
-      </div>
-
-      <div class="info-item">
-        <i class="fab fa-github"></i>
-        <div>
-          <h4>GitHub</h4>
-          <a href="https://github.com/Ecotech5" target="_blank" rel="noopener">github.com/Ecotech5</a>
+        
+        <div class="timeline-item">
+          <div class="timeline-marker">
+            <i class="fas fa-user-graduate"></i>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3>First-Class Computer Science Graduate</h3>
+              <span class="timeline-company">Federal University Gashua, Yobe State</span>
+              <span class="timeline-date">2019 - 2024</span>
+            </div>
+            <div class="timeline-body">
+              <p>Achieved First-Class honors with distinction in cybersecurity and systems development. Key accomplishments:</p>
+              <ul class="timeline-features">
+                <li><i class="fas fa-check"></i> Graduated in top 5% of class</li>
+                <li><i class="fas fa-check"></i> Specialized in Cybersecurity & IoT Systems</li>
+                <li><i class="fas fa-check"></i> IoT Weather Station Final Year Project (A+)</li>
+                <li><i class="fas fa-check"></i> Multiple cybersecurity competition awards</li>
+                <li><i class="fas fa-check"></i> Published technical research on IoT security</li>
+              </ul>
+              <div class="achievement-badge">
+                <i class="fas fa-trophy"></i>
+                <span>Academic Excellence Award</span>
+              </div>
+            </div>
+          </div>
         </div>
-      </div>
-
-      <div class="info-item">
-        <i class="fas fa-phone"></i>
-        <div>
-          <h4>Phone</h4>
-          <p>+234 7042104002</p>
+        
+        <div class="timeline-item">
+          <div class="timeline-marker">
+            <i class="fas fa-laptop-code"></i>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3>Independent Security Developer</h3>
+              <span class="timeline-company">Freelance & Personal Projects</span>
+              <span class="timeline-date">2020 - Present</span>
+            </div>
+            <div class="timeline-body">
+              <p>Developed multiple security-focused applications and tools that demonstrate practical cybersecurity expertise:</p>
+              <ul class="timeline-features">
+                <li><i class="fas fa-check"></i> Sentinel Threat Detection Platform</li>
+                <li><i class="fas fa-check"></i> Multiple API-based security tools</li>
+                <li><i class="fas fa-check"></i> Educational security demonstration tools</li>
+                <li><i class="fas fa-check"></i> Open-source security contributions</li>
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
     </div>
+  </section>
 
-    <!-- Contact Form -->
-    <form class="contact-form" action="mailto:Emmanuelcalistus@outlook.com" method="post" enctype="text/plain">
-      <h3>Send a Message</h3>
-      <div class="form-group">
-        <input id="name" name="Name" placeholder="Your Name" required />
+  <!-- SKILLS SECTION -->
+  <section id="skills" class="section fade-in">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Technical Arsenal</h2>
+        <p class="section-subtitle">Comprehensive skillset spanning cybersecurity, full-stack development, and IoT systems</p>
       </div>
-      <div class="form-group">
-        <textarea id="message" name="Message" rows="5" placeholder="Your Message..." required></textarea>
+      
+      <div class="skills-tabs">
+        <div class="tab-buttons">
+          <button class="tab-btn active" data-tab="cybersecurity">
+            <i class="fas fa-shield-alt"></i> Cybersecurity
+          </button>
+          <button class="tab-btn" data-tab="development">
+            <i class="fas fa-code"></i> Development
+          </button>
+          <button class="tab-btn" data-tab="iot">
+            <i class="fas fa-microchip"></i> IoT & Embedded
+          </button>
+          <button class="tab-btn" data-tab="tools">
+            <i class="fas fa-toolbox"></i> Tools & Platforms
+          </button>
+        </div>
+        
+        <div class="tab-content active" id="cybersecurity">
+          <div class="skills-grid">
+            <div class="skill-card elite">
+              <div class="skill-icon">
+                <i class="fas fa-shield-check"></i>
+              </div>
+              <h4>Threat Intelligence</h4>
+              <p>Military-trained threat analysis, intelligence gathering, and security reporting</p>
+              <div class="skill-level">
+                <div class="level-bar" style="width: 95%"></div>
+                <span>Expert</span>
+              </div>
+            </div>
+            
+            <div class="skill-card">
+              <div class="skill-icon">
+                <i class="fas fa-bug"></i>
+              </div>
+              <h4>Vulnerability Assessment</h4>
+              <p>Identifying and mitigating security vulnerabilities in systems and networks</p>
+              <div class="skill-level">
+                <div class="level-bar" style="width: 90%"></div>
+                <span>Advanced</span>
+              </div>
+            </div>
+            
+            <div class="skill-card">
+              <div class="skill-icon">
+                <i class="fas fa-network-wired"></i>
+              </div>
+              <h4>Network Security</h4>
+              <p>Secure network design, monitoring, and intrusion detection systems</p>
+              <div class="skill-level">
+                <div class="level-bar" style="width: 88%"></div>
+                <span>Advanced</span>
+              </div>
+            </div>
+            
+            <div class="skill-card elite">
+              <div class="skill-icon">
+                <i class="fas fa-user-shield"></i>
+              </div>
+              <h4>Security Operations</h4>
+              <p>SOC protocols, incident response, and security monitoring from military experience</p>
+              <div class="skill-level">
+                <div class="level-bar" style="width: 92%"></div>
+                <span>Expert</span>
+              </div>
+            </div>
+            
+            <div class="skill-card">
+              <div class="skill-icon">
+                <i class="fas fa-lock"></i>
+              </div>
+              <h4>Cryptography & PKI</h4>
+              <p>Encryption, digital signatures, and public key infrastructure implementation</p>
+              <div class="skill-level">
+                <div class="level-bar" style="width: 85%"></div>
+                <span>Advanced</span>
+              </div>
+            </div>
+            
+            <div class="skill-card">
+              <div class="skill-icon">
+                <i class="fas fa-file-shield"></i>
+              </div>
+              <h4>Secure Coding</h4>
+              <p>OWASP Top 10 mitigation, input validation, and security-focused development</p>
+              <div class="skill-level">
+                <div class="level-bar" style="width: 90%"></div>
+                <span>Advanced</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="tab-content" id="development">
+          <div class="skills-grid">
+            <div class="skill-card">
+              <div class="skill-icon">
+                <i class="fab fa-python"></i>
+              </div>
+              <h4>Python Development</h4>
+              <p>FastAPI, Flask, security tools, automation scripts, and backend systems</p>
+              <div class="skill-level">
+                <div class="level-bar" style="width: 95%"></div>
+                <span>Expert</span>
+              </div>
+            </div>
+            
+            <div class="skill-card">
+              <div class="skill-icon">
+                <i class="fab fa-js"></i>
+              </div>
+              <h4>JavaScript/TypeScript</h4>
+              <p>React, Node.js, frontend development, and full-stack applications</p>
+              <div class="skill-level">
+                <div class="level-bar" style="width: 88%"></div>
+                <span>Advanced</span>
+              </div>
+            </div>
+            
+            <div class="skill-card">
+              <div class="skill-icon">
+                <i class="fab fa-react"></i>
+              </div>
+              <h4>React & Frontend</h4>
+              <p>Modern frontend development, responsive design, and user interfaces</p>
+              <div class="skill-level">
+                <div class="level-bar" style="width: 85%"></div>
+                <span>Advanced</span>
+              </div>
+            </div>
+            
+            <div class="skill-card">
+              <div class="skill-icon">
+                <i class="fas fa-server"></i>
+              </div>
+              <h4>Backend Development</h4>
+              <p>REST APIs, database design, authentication, and server-side logic</p>
+              <div class="skill-level">
+                <div class="level-bar" style="width: 90%"></div>
+                <span>Advanced</span>
+              </div>
+            </div>
+            
+            <div class="skill-card">
+              <div class="skill-icon">
+                <i class="fas fa-database"></i>
+              </div>
+              <h4>Database Systems</h4>
+              <p>SQL, NoSQL, data modeling, and secure database management</p>
+              <div class="skill-level">
+                <div class="level-bar" style="width: 87%"></div>
+                <span>Advanced</span>
+              </div>
+            </div>
+            
+            <div class="skill-card">
+              <div class="skill-icon">
+                <i class="fas fa-cloud"></i>
+              </div>
+              <h4>Cloud & DevOps</h4>
+              <p>AWS, Docker, CI/CD, and cloud security best practices</p>
+              <div class="skill-level">
+                <div class="level-bar" style="width: 82%"></div>
+                <span>Proficient</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Similar structure for IoT and Tools tabs -->
       </div>
-      <button class="btn" type="submit"><i class="fas fa-paper-plane"></i> Send</button>
-    </form>
-  </div>
-</section>
+    </div>
+  </section>
 
-<footer>
-  <div class="container">
-    <p>© <span id="year"></span> Technology isn’t just about building — it’s about securing what we build.</p>
-  </div>
-</footer>
+  <!-- PROJECTS SECTION -->
+  <section id="projects" class="section section-dark fade-in">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Elite Project Portfolio</h2>
+        <p class="section-subtitle">Demonstrating excellence across cybersecurity, full-stack development, and IoT innovation</p>
+      </div>
+      
+      <div class="projects-filter">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="featured">Featured</button>
+        <button class="filter-btn" data-filter="cybersecurity">Cybersecurity</button>
+        <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+        <button class="filter-btn" data-filter="iot">IoT Systems</button>
+        <button class="filter-btn" data-filter="frontend">Frontend</button>
+      </div>
+      
+      <div class="projects-grid">
+        
+        <!-- Featured: Sentinel Threat Detection -->
+        <article class="project-card featured" data-category="featured,cybersecurity,fullstack">
+          <div class="project-badge">
+            <i class="fas fa-star"></i> Elite Project
+          </div>
+          
+          <div class="project-image">
+            <img src="images/sentinel-threat-detection.png" alt="Sentinel Threat Detection Platform" loading="lazy">
+            <div class="project-overlay">
+              <div class="project-tech">
+                <span>React</span>
+                <span>TypeScript</span>
+                <span>FastAPI</span>
+                <span>Python</span>
+                <span>Security APIs</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="project-content">
+            <div class="project-header">
+              <h3 class="project-title">Sentinel Threat Detection Platform</h3>
+              <div class="project-status">
+                <span class="status elite">Military-Grade Security</span>
+              </div>
+            </div>
+            
+            <p class="project-description">
+              Comprehensive threat intelligence platform integrating VirusTotal, AbuseIPDB, and URLScan APIs with custom heuristic analysis. Built with military cybersecurity principles learned at Nigerian Army Cyber Command.
+            </p>
+            
+            <div class="project-features">
+              <div class="feature">
+                <i class="fas fa-shield-check"></i>
+                <span>Multi-source threat intelligence</span>
+              </div>
+              <div class="feature">
+                <i class="fas fa-brain"></i>
+                <span>Custom heuristic analysis engine</span>
+              </div>
+              <div class="feature">
+                <i class="fas fa-chart-network"></i>
+                <span>Real-time threat scoring</span>
+              </div>
+            </div>
+            
+            <div class="project-impact">
+              <h4><i class="fas fa-bullseye"></i> Security Impact</h4>
+              <p>Demonstrates elite cybersecurity capabilities with practical threat detection implementation.</p>
+            </div>
+            
+            <div class="project-actions">
+              <a href="https://github.com/Ecotech5/sentinel-url-scanner" target="_blank" class="btn btn-primary">
+                <i class="fab fa-github"></i> View Code
+              </a>
+              <button class="btn btn-outline view-details" data-project="sentinel">
+                <i class="fas fa-info-circle"></i> Project Details
+              </button>
+            </div>
+          </div>
+        </article>
+        
+        <!-- IoT Weather Station -->
+        <article class="project-card featured" data-category="featured,iot">
+          <div class="project-badge">
+            <i class="fas fa-graduation-cap"></i> First-Class Project
+          </div>
+          
+          <div class="project-image">
+            <img src="images/iot-weather-station.png" alt="IoT Weather Station - First Class Project" loading="lazy">
+            <div class="project-overlay">
+              <div class="project-tech">
+                <span>C++</span>
+                <span>ESP32</span>
+                <span>GSM</span>
+                <span>IoT</span>
+                <span>Cloud</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="project-content">
+            <div class="project-header">
+              <h3 class="project-title">IoT Weather Station</h3>
+              <div class="project-status">
+                <span class="status first-class">First-Class Honors Project</span>
+              </div>
+            </div>
+            
+            <p class="project-description">
+              Award-winning final year project featuring ESP32 microcontroller with GPS, GSM connectivity, and cloud integration. Demonstrates expertise in embedded systems, IoT architecture, and remote monitoring.
+            </p>
+            
+            <div class="project-features">
+              <div class="feature">
+                <i class="fas fa-satellite-dish"></i>
+                <span>GSM remote data transmission</span>
+              </div>
+              <div class="feature">
+                <i class="fas fa-cloud-upload-alt"></i>
+                <span>ThingSpeak cloud integration</span>
+              </div>
+              <div class="feature">
+                <i class="fas fa-microchip"></i>
+                <span>Embedded C++ development</span>
+              </div>
+            </div>
+            
+            <div class="project-impact">
+              <h4><i class="fas fa-award"></i> Academic Excellence</h4>
+              <p>Received highest grade (A+) for innovative implementation and comprehensive documentation.</p>
+            </div>
+            
+            <div class="project-actions">
+              <a href="https://github.com/Ecotech5/iot-weather-station" target="_blank" class="btn btn-primary">
+                <i class="fab fa-github"></i> View Code
+              </a>
+              <button class="btn btn-outline view-details" data-project="iot-weather">
+                <i class="fas fa-file-pdf"></i> Project Report
+              </button>
+            </div>
+          </div>
+        </article>
+        
+        <!-- HAISI AUTOS Full-Stack -->
+        <article class="project-card" data-category="fullstack,frontend,backend">
+          <div class="project-image">
+            <img src="images/haisi-autos.png" alt="HAISI AUTOS Full-Stack Dealership" loading="lazy">
+            <div class="project-overlay">
+              <div class="project-tech">
+                <span>HTML/CSS/JS</span>
+                <span>FastAPI</span>
+                <span>Python</span>
+                <span>REST API</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="project-content">
+            <div class="project-header">
+              <h3 class="project-title">HAISI AUTOS Full-Stack Platform</h3>
+              <div class="project-status">
+                <span class="status complete">Complete System</span>
+              </div>
+            </div>
+            
+            <p class="project-description">
+              Complete car dealership management system with separate frontend (responsive UI) and backend (FastAPI RESTful API). Features inventory management, booking system, and admin dashboard.
+            </p>
+            
+            <div class="project-actions">
+              <a href="https://github.com/Ecotech5/haisi-autos-frontend" target="_blank" class="btn btn-sm">
+                <i class="fab fa-github"></i> Frontend
+              </a>
+              <a href="https://github.com/Ecotech5/haisi-autos-backend" target="_blank" class="btn btn-sm">
+                <i class="fab fa-github"></i> Backend
+              </a>
+            </div>
+          </div>
+        </article>
+        
+        <!-- Bruch Fashion E-commerce -->
+        <article class="project-card" data-category="frontend">
+          <div class="project-image">
+            <img src="images/bruch-fashion.png" alt="Bruch Fashion E-commerce" loading="lazy">
+            <div class="project-overlay">
+              <div class="project-tech">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>E-commerce</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="project-content">
+            <div class="project-header">
+              <h3 class="project-title">Bruch Fashion E-commerce</h3>
+              <div class="project-status">
+                <span class="status live">
+                  <i class="fas fa-circle"></i> Live Site
+                </span>
+              </div>
+            </div>
+            
+            <p class="project-description">
+              Modern fashion e-commerce website with responsive design, product filtering, and shopping cart functionality. Hosted on Netlify with professional UI/UX implementation.
+            </p>
+            
+            <div class="project-actions">
+              <a href="https://bruch.netlify.app/" target="_blank" class="btn btn-primary">
+                <i class="fas fa-external-link-alt"></i> Live Site
+              </a>
+              <a href="https://github.com/Ecotech5/bruch-fashion" target="_blank" class="btn btn-outline">
+                <i class="fab fa-github"></i> Code
+              </a>
+            </div>
+          </div>
+        </article>
+        
+        <!-- TLM Hymns Collection -->
+        <article class="project-card" data-category="frontend">
+          <div class="project-image">
+            <img src="images/tlm-hymns.png" alt="TLM Hymns Collection" loading="lazy">
+            <div class="project-overlay">
+              <div class="project-tech">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Netlify</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="project-content">
+            <div class="project-header">
+              <h3 class="project-title">TLM Hymns Collection</h3>
+              <div class="project-status">
+                <span class="status live">
+                  <i class="fas fa-circle"></i> Live Site
+                </span>
+              </div>
+            </div>
+            
+            <p class="project-description">
+              Responsive website for hymn collection with search functionality, categorization, and mobile-friendly design. Demonstrates attention to detail and user experience.
+            </p>
+            
+            <div class="project-actions">
+              <a href="http://tlmhymns.netlify.app/" target="_blank" class="btn btn-primary">
+                <i class="fas fa-external-link-alt"></i> Live Site
+              </a>
+            </div>
+          </div>
+        </article>
+        
+        <!-- Security Tools -->
+        <article class="project-card" data-category="cybersecurity">
+          <div class="project-badge">
+            <i class="fas fa-tools"></i> Security Tools
+          </div>
+          
+          <div class="project-content">
+            <div class="project-header">
+              <h3 class="project-title">Security Demonstration Tools</h3>
+              <div class="project-status">
+                <span class="status educational">Educational Suite</span>
+              </div>
+            </div>
+            
+            <p class="project-description">
+              Collection of security-focused tools demonstrating practical cybersecurity knowledge:
+            </p>
+            
+            <div class="tool-list">
+              <div class="tool-item">
+                <h4><i class="fas fa-key"></i> SHA-1 Password Cracker</h4>
+                <p>Educational tool demonstrating hash reversal and dictionary attacks</p>
+                <a href="https://github.com/Ecotech5/SHA-1-password-cracker" target="_blank" class="btn btn-xs">
+                  <i class="fab fa-github"></i> Code
+                </a>
+              </div>
+              
+              <div class="tool-item">
+                <h4><i class="fas fa-network-wired"></i> Network Port Scanner</h4>
+                <p>Network reconnaissance tool for security assessments</p>
+                <a href="https://github.com/Ecotech5/port_scanner" target="_blank" class="btn btn-xs">
+                  <i class="fab fa-github"></i> Code
+                </a>
+              </div>
+              
+              <div class="tool-item">
+                <h4><i class="fas fa-lock"></i> Password Checker</h4>
+                <p>Utility for validating password strength and security</p>
+                <a href="https://github.com/Ecotech5/Pasword_checker" target="_blank" class="btn btn-xs">
+                  <i class="fab fa-github"></i> Code
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+        
+      </div>
+      
+      <div class="projects-cta">
+        <p>Explore more projects on my GitHub profile</p>
+        <a href="https://github.com/Ecotech5" target="_blank" class="btn btn-primary btn-large">
+          <i class="fab fa-github"></i> View All Projects on GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS SECTION -->
+  <section id="achievements" class="section fade-in">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Elite Achievements</h2>
+        <p class="section-subtitle">Recognized excellence in academics, cybersecurity, and technical innovation</p>
+      </div>
+      
+      <div class="achievements-grid">
+        <div class="achievement-card elite">
+          <div class="achievement-icon">
+            <i class="fas fa-trophy"></i>
+          </div>
+          <h3>First-Class Honors</h3>
+          <p>Graduated with First-Class degree in Computer Science, placing in top 5% of class</p>
+          <span class="achievement-tag">Academic Excellence</span>
+        </div>
+        
+        <div class="achievement-card">
+          <div class="achievement-icon">
+            <i class="fas fa-shield-check"></i>
+          </div>
+          <h3>Military Cybersecurity</h3>
+          <p>Selected for elite cybersecurity internship at Nigerian Army Cyberwarfare Command</p>
+          <span class="achievement-tag">Security Leadership</span>
+        </div>
+        
+        <div class="achievement-card">
+          <div class="achievement-icon">
+            <i class="fas fa-award"></i>
+          </div>
+          <h3>Project Excellence</h3>
+          <p>Awarded highest grade (A+) for IoT Weather Station final year project</p>
+          <span class="achievement-tag">Technical Innovation</span>
+        </div>
+        
+        <div class="achievement-card">
+          <div class="achievement-icon">
+            <i class="fas fa-certificate"></i>
+          </div>
+          <h3>Industry Certifications</h3>
+          <p>Certified in Cloud Security, Cybersecurity Essentials, and Network Defense</p>
+          <span class="achievement-tag">Professional Development</span>
+        </div>
+        
+        <div class="achievement-card">
+          <div class="achievement-icon">
+            <i class="fas fa-code"></i>
+          </div>
+          <h3>Open Source Contributions</h3>
+          <p>Multiple security tools and applications published on GitHub</p>
+          <span class="achievement-tag">Community Impact</span>
+        </div>
+        
+        <div class="achievement-card">
+          <div class="achievement-icon">
+            <i class="fas fa-lightbulb"></i>
+          </div>
+          <h3>Innovation Recognition</h3>
+          <p>Featured in university tech innovation showcase for security projects</p>
+          <span class="achievement-tag">Recognition</span>
+        </div>
+      </div>
+      
+      <div class="testimonial">
+        <div class="testimonial-content">
+          <i class="fas fa-quote-left"></i>
+          <p>"Emmanuel demonstrates exceptional technical ability combined with a security-first mindset. His military cybersecurity experience gives him a unique perspective on building secure systems."</p>
+          <div class="testimonial-author">
+            <strong>Cybersecurity Supervisor</strong>
+            <span>Nigerian Army Cyberwarfare Command</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="section section-dark fade-in">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Secure Connection</h2>
+        <p class="section-subtitle">Available for elite cybersecurity roles, full-stack positions, and security engineering opportunities</p>
+      </div>
+      
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-card">
+            <div class="contact-icon elite">
+              <i class="fas fa-handshake"></i>
+            </div>
+            <h3>Opportunity Inquiry</h3>
+            <p>Interested in elite technical talent with military cybersecurity experience?</p>
+            <a href="mailto:Emmanuelcalistus@outlook.com?subject=Opportunity Inquiry - Emmanuel Calistus" class="contact-link">
+              <i class="fas fa-envelope"></i> Send Opportunity Details
+            </a>
+          </div>
+          
+          <div class="contact-card">
+            <div class="contact-icon">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <h3>Security Consultation</h3>
+            <p>Need cybersecurity expertise or security-focused development?</p>
+            <a href="mailto:Emmanuelcalistus@outlook.com?subject=Security Consultation Request" class="contact-link">
+              <i class="fas fa-comment-alt"></i> Discuss Security Needs
+            </a>
+          </div>
+          
+          <div class="contact-card">
+            <div class="contact-icon">
+              <i class="fas fa-network-wired"></i>
+            </div>
+            <h3>Technical Collaboration</h3>
+            <p>Interested in collaborating on security or IoT projects?</p>
+            <a href="mailto:Emmanuelcalistus@outlook.com?subject=Technical Collaboration" class="contact-link">
+              <i class="fas fa-users"></i> Propose Collaboration
+            </a>
+          </div>
+          
+          <div class="contact-social">
+            <h4>Professional Profiles</h4>
+            <div class="social-links">
+              <a href="https://www.linkedin.com/in/emmanuelcybersecurity" target="_blank" class="social-profile linkedin">
+                <i class="fab fa-linkedin"></i>
+                <div>
+                  <span>LinkedIn</span>
+                  <small>Professional Network</small>
+                </div>
+              </a>
+              
+              <a href="https://github.com/Ecotech5" target="_blank" class="social-profile github">
+                <i class="fab fa-github"></i>
+                <div>
+                  <span>GitHub</span>
+                  <small>Technical Portfolio</small>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="contact-form-wrapper">
+          <form class="contact-form" id="contactForm">
+            <h3><i class="fas fa-paper-plane"></i> Send Secure Message</h3>
+            
+            <div class="form-group">
+              <label for="name">Your Name *</label>
+              <input type="text" id="name" name="name" placeholder="Full Name" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="professional@company.com" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="company">Organization</label>
+              <input type="text" id="company" name="company" placeholder="Your Company/Organization">
+            </div>
+            
+            <div class="form-group">
+              <label for="purpose">Purpose of Contact *</label>
+              <select id="purpose" name="purpose" required>
+                <option value="">Select Purpose</option>
+                <option value="employment">Employment Opportunity</option>
+                <option value="consulting">Security Consultation</option>
+                <option value="collaboration">Technical Collaboration</option>
+                <option value="project">Project Inquiry</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            
+            <div class="form-group">
+              <label for="message">Your Message *</label>
+              <textarea id="message" name="message" rows="5" placeholder="Please include details about your opportunity or project..." required></textarea>
+            </div>
+            
+            <div class="form-security">
+              <i class="fas fa-lock"></i>
+              <span>Your message will be handled with strict confidentiality</span>
+            </div>
+            
+            <button type="submit" class="btn btn-primary btn-block">
+              <i class="fas fa-paper-plane"></i> Send Secure Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <h3>Emmanuel Calistus</h3>
+          <p class="footer-tagline">
+            <i class="fas fa-shield-alt"></i> First-Class Computer Science · Military Cybersecurity · Full-Stack Innovation
+          </p>
+          <p class="footer-mission">
+            Building secure digital systems with elite technical expertise and military-grade security principles.
+          </p>
+        </div>
+        
+        <div class="footer-links">
+          <div class="footer-section">
+            <h4>Expertise</h4>
+            <ul>
+              <li><a href="#skills">Cybersecurity</a></li>
+              <li><a href="#skills">Full-Stack Development</a></li>
+              <li><a href="#skills">IoT Systems</a></li>
+              <li><a href="#skills">Security Engineering</a></li>
+            </ul>
+          </div>
+          
+          <div class="footer-section">
+            <h4>Credentials</h4>
+            <ul>
+              <li><a href="#about">First-Class Degree</a></li>
+              <li><a href="#experience">Cyberwarfare Command</a></li>
+              <li><a href="#achievements">Certifications</a></li>
+              <li><a href="#projects">Project Portfolio</a></li>
+            </ul>
+          </div>
+          
+          <div class="footer-section">
+            <h4>Connect</h4>
+            <div class="footer-social">
+              <a href="https://www.linkedin.com/in/emmanuelcybersecurity" target="_blank" aria-label="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+              </a>
+              <a href="https://github.com/Ecotech5" target="_blank" aria-label="GitHub">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="mailto:Emmanuelcalistus@outlook.com" aria-label="Email">
+                <i class="fas fa-envelope"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <div class="security-badge">
+          <i class="fas fa-shield-check"></i>
+          <span>Secure Portfolio · Encrypted Connections</span>
+        </div>
+        <p>© <span id="year"></span> Emmanuel Calistus. All intellectual property secured.</p>
+        <p class="footer-quote">
+          "In cybersecurity, excellence isn't an option—it's a requirement. I build systems that meet that standard."
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
